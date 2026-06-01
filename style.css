@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #66B3FF;
+  height: 100vh; /* 確保 body 撐滿視窗高度以達成垂直置中 */
+  overflow: hidden; /* 防止出現捲軸 */
+  font-family: "Microsoft JhengHei", "Apple LiGothic Medium", sans-serif;
+}
+
+/* 模擬底片孔洞裝飾 (螢幕上下方) */
+body::before, body::after {
+  content: "■ ■ ■ ■ ■ tobacco ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■";
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 15px;
+  font-size: 20px;
+  position: absolute;
+}
+body::before { top: 10px; }
+body::after { bottom: 10px; }
+
+.booth-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  border: 3px dashed rgba(255,255,255,0.6);
+  padding: 10px 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.booth-header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.booth-header p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.camera-status {
+  margin-top: 15px;
+  display: flex;
+  gap: 20px;
+  color: #003366; /* 深藍色文字 */
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 5px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+canvas {
+  border: 8px solid #333; /* 厚實的相機邊框感 */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
